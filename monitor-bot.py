@@ -75,7 +75,7 @@ def enable_motion():
 # else:
 #     BASE_DIR = Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share")) / "monitor-bot"
 
-BASE_DIR = Path.cwd()
+BASE_DIR = Path.home()
 # BASE_DIR.mkdir(parents=True, exist_ok=True)
 CONFIG_FILE = os.environ.get("MONITOR_BOT_CONFIG", str(BASE_DIR / "config.json"))
 

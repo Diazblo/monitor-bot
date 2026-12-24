@@ -5,7 +5,6 @@ Wants=network-online.target
 
 [Service]
 Type=simple
-WorkingDirectory=~
 ExecStart=/usr/bin/python3 /usr/bin/monitor-bot.py
 Restart=always
 RestartSec=5
