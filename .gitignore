@@ -1,0 +1,9 @@
+.venv/
+config.json
+__pycache__/
+*.pyc
+data/
+*.jpg
+*.wav
+*.mp4
+*.tmp

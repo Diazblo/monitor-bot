@@ -1,0 +1,7 @@
+opencv-python
+numpy
+pyTelegramBotAPI
+sounddevice
+soundfile
+pydub
+psutil
